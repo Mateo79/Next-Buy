@@ -1,0 +1,8 @@
+- Quels sont les produits les plus vendus par département ?
+- Quels produits ont le taux de réachat (reordered) le plus élevé, et dans quels rayons se trouvent-ils ?
+- Quels produits sont souvent ajoutés en premier dans le panier (add_to_cart_order = 1) ? Sont-ils différents des bestsellers ?
+- Peut-on identifier des profils types de clients (ex: "acheteur du matin", "panier moyen élevé", "client fidèle") à partir de leurs habitudes de commande ?
+- Quels produits sont fréquemment achetés ensemble (analyse de co-achat) ? Peut-on en déduire des opportunités de cross-selling ?
+- Peut-on prédire si un client va récommander un produit lors de sa prochaine commande (classification binaire : cible reordered) ?
+- À quels moments de la journée / jour de la semaine les commandes de certains départements (ex: "pet food", "alcohol") explosent-elles ?
+- Existe-t-il une corrélation entre le nombre de produits dans un panier et la probabilité de réachat ?

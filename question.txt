@@ -1,0 +1,4 @@
+Définir les 8 questions business prioritaires (ex: prédiction de réachat, segmentation clients, analyse des paniers moyens, optimisation du merchandising, etc.).
+Structurer le plan du notebook : ordre logique des cellules, sections de preprocessing, EDA, modélisation, interprétation.
+Choisir la stack technique : Pandas/Polars, Scikit-learn/XGBoost/LightGBM, Matplotlib/Seaborn/Plotly.
+Prévoir la reproductibilité : gestion des chemins relatifs, fichier requirements.txt, seeds aléatoires, documentation des étapes.  

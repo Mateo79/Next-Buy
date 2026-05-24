@@ -1,2 +1,1 @@
-# Next-Buy
-Epitech project
+# NextBuy
